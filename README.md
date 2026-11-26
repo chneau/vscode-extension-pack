@@ -1,4 +1,21 @@
-# extension-pack
+# vscode-extension-pack
 
-This extension pack is designed just for me. It allows me to keep track in one
-place of the extensions and global settings I use in my development environment.
+Curated VS Code extension pack for everyday development.
+
+## Install
+
+Install `chneau-extension-pack` from the VS Code Marketplace, or build a VSIX from source.
+
+## Build
+
+```bash
+bun install
+bun run build
+bun run publish
+```
+
+`publish` builds the extension and pushes it to both the VS Code Marketplace and Open VSX.
+
+## License
+
+MIT
