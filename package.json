@@ -39,12 +39,12 @@
 		"lint": "tsc --noEmit"
 	},
 	"devDependencies": {
-		"@types/node": "^26.6.3",
+		"@types/node": "^26.6.12",
 		"@types/vscode": "1.99.0",
-		"@vscode/vsce": "^4.0.0",
+		"@vscode/vsce": "^4.1.1",
 		"esbuild": "^0.28.2",
-		"ovsx": "^1.2.0",
-		"typescript": "^7.0.2"
+		"ovsx": "^1.5.0",
+		"typescript": "^7.1.2"
 	},
 	"extensionPack": [
 		"biomejs.biome",
